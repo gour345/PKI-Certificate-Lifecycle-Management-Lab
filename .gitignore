@@ -221,3 +221,25 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# PKI private keys and sensitive files
+*.key
+*.pem
+*.p12
+*.pfx
+
+# Generated certificate files
+*.crt
+*.csr
+*.crl
+*.sig
+*.pub
+
+# CA database and generated files
+certs/
+index.txt*
+int-index.txt*
+serial*
+int-serial*
+crlnumber*
+int-crlnumber*

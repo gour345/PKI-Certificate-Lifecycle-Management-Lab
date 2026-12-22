@@ -1,0 +1,21 @@
+[ca]
+default_ca = lab
+[lab]
+database = int-index.txt
+new_certs_dir = certs
+serial = int-serial
+crlnumber = int-crlnumber
+certificate = int.crt
+private_key = int.key
+default_md = sha256
+default_days = 90
+default_crl_days = 30
+policy = pol
+unique_subject = no
+x509_extensions = codesign
+[pol]
+commonName = supplied
+[codesign]
+basicConstraints = CA:FALSE
+keyUsage = critical, digitalSignature
+extendedKeyUsage = codeSigning
